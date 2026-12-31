@@ -1,5 +1,7 @@
 # DwellRing
 
+[Open DwellRing · 在线体验](https://loaff123.github.io/dwellring/)
+
 A visitor stays for 59 seconds. A screen repeats 13 slots. Which arrivals leave time to see a full night market announcement if slot three goes blank?
 
 DwellRing arranges fixed play counts on one screen. It tests the seam between loops, keeps reserved slots in place and shows every position a message can occupy in an optimal order. Try the station example. With slot three blank, the market message covers **84 of 130 possible arrival seconds**. Restoring it gives 124 seconds. These are timing opportunities under uniform arrivals. Attention and audience size are unknown.
