@@ -1,0 +1,32 @@
+{
+  "slot": 10,
+  "dwell": 59,
+  "protect": true,
+  "pins": "A.....C...BA.",
+  "messages": [
+    {
+      "name": "Departures",
+      "plays": 4,
+      "seconds": 7,
+      "weight": 3
+    },
+    {
+      "name": "Bike hire",
+      "plays": 3,
+      "seconds": 9,
+      "weight": 2
+    },
+    {
+      "name": "Night market",
+      "plays": 3,
+      "seconds": 5,
+      "weight": 5
+    },
+    {
+      "name": "Gallery",
+      "plays": 3,
+      "seconds": 5,
+      "weight": 4
+    }
+  ]
+}

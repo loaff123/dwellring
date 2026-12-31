@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DwellRing · Signage loop planner</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<header><div class="line wrap">
+<h1><span class="logo"></span>DwellRing</h1>
+<span id="sub"></span><span class="grow"></span>
+<button id="lang">简体中文</button><button class="solid" id="csv"></button>
+</div></header>
+<main class="wrap">
+<section class="bar">
+<div><label id="ls" for="sample"></label><select id="sample"></select></div>
+<div><label id="ld" for="dwell"></label><input id="dwell" type="number" min="1" max="3600" required></div>
+<div><label id="lp" for="policy"></label><select id="policy"></select></div>
+<button id="apply" class="solid"></button><button id="edit"></button>
+</section>
+<section id="editor" hidden>
+<h2 id="eh"></h2><p id="format"></p>
+<label for="json" id="jsonTitle"></label><textarea id="json" rows="11" spellcheck="false"></textarea>
+<div class="line"><button id="use" class="solid"></button><button id="cancel"></button></div>
+</section>
+<p id="error" role="alert"></p>
+<div id="view">
+<div class="summary" id="stats" aria-live="polite"></div>
+<div class="grid">
+<section class="dial">
+<div class="line between"><h2 id="loop"></h2><span id="speed"></span></div>
+<div id="wheel">
+<div id="rim"></div><div id="slots"></div>
+<div class="hub"><small id="slot"></small><strong id="who"></strong><span id="when"></span><span id="impact"></span></div>
+</div>
+<div class="line between"><button id="prior">←</button><span id="owners"></span><button id="after">→</button></div>
+<div class="line"><button id="pin"></button><button id="worst"></button></div>
+</section>
+<section class="map">
+<div class="line between"><h2 id="arrivals"></h2><button id="toggle"></button></div>
+<p id="guide"></p>
+<div id="tracks"></div>
+<div class="line legend"><span id="hit"></span><span id="miss"></span><span id="lost"></span></div>
+<p id="explain"></p>
+<div class="line between ranks"><span id="rank"></span><div class="line"><button id="prev">←</button><button id="next">→</button></div></div>
+<form id="jump"><label for="rankInput" id="jumpTitle"></label><input id="rankInput" inputmode="numeric" maxlength="20" required><button id="go"></button></form><p id="rangeError" role="alert"></p>
+</section>
+</div>
+<section class="compare">
+<div class="line between"><h2 id="other"></h2><button id="save"></button></div>
+<p id="note"></p>
+<div id="table"></div>
+<form id="manual"><label for="order" id="manualTitle"></label><input id="order" maxlength="20" spellcheck="false" autocomplete="off"><button id="check"></button></form>
+<p id="bad" role="alert"></p>
+</section>
+</div>
+<footer id="foot"></footer>
+</main>
+<script type="module" src="./app.mjs"></script>
+</html>

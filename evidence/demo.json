@@ -1,0 +1,118 @@
+{
+  "order": "ABCADBCADCBAD",
+  "rows": [
+    {
+      "floor": 102,
+      "total": 390,
+      "loss": 84,
+      "letter": "A",
+      "nominal": 130,
+      "drops": [
+        {
+          "slot": 1,
+          "covered": 130
+        },
+        {
+          "slot": 4,
+          "covered": 112
+        },
+        {
+          "slot": 8,
+          "covered": 102
+        },
+        {
+          "slot": 12,
+          "covered": 122
+        }
+      ]
+    },
+    {
+      "floor": 90,
+      "total": 260,
+      "loss": 80,
+      "letter": "B",
+      "nominal": 130,
+      "drops": [
+        {
+          "slot": 2,
+          "covered": 100
+        },
+        {
+          "slot": 6,
+          "covered": 90
+        },
+        {
+          "slot": 11,
+          "covered": 90
+        }
+      ]
+    },
+    {
+      "floor": 84,
+      "total": 620,
+      "loss": 200,
+      "letter": "C",
+      "nominal": 124,
+      "drops": [
+        {
+          "slot": 3,
+          "covered": 84
+        },
+        {
+          "slot": 7,
+          "covered": 108
+        },
+        {
+          "slot": 10,
+          "covered": 94
+        }
+      ]
+    },
+    {
+      "floor": 94,
+      "total": 520,
+      "loss": 144,
+      "letter": "D",
+      "nominal": 130,
+      "drops": [
+        {
+          "slot": 5,
+          "covered": 94
+        },
+        {
+          "slot": 9,
+          "covered": 104
+        },
+        {
+          "slot": 13,
+          "covered": 94
+        }
+      ]
+    }
+  ],
+  "floor": 84,
+  "total": 1790,
+  "loss": 200,
+  "possible": [
+    "A",
+    "B",
+    "C",
+    "AD",
+    "AD",
+    "B",
+    "C",
+    "AD",
+    "AD",
+    "C",
+    "B",
+    "A",
+    "D"
+  ],
+  "count": "4",
+  "rank": "1",
+  "budget": {
+    "edges": 2088,
+    "states": 199,
+    "options": 192
+  }
+}
